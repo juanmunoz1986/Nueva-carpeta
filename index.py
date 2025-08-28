@@ -65,6 +65,7 @@ class AnalizadorApp:
         self.root = root
         self.root.title("Analizador de Velas Envolventes")
         self.root.geometry("500x500") # Ancho x Alto
+        self.root.resizable(False, False)
 
         # --- Frame para la entrada de datos ---
         frame_datos = tk.Frame(root, padx=10, pady=10)
