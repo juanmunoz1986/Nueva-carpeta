@@ -1,0 +1,36 @@
+# Entornos virtuales
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Archivos de configuración de IDEs
+.vscode/
+.idea/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de log
+*.log
+
+# Archivos de caché
+*.cache
+*.pyo
+
+# Archivos de pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Archivos de configuración de Python
+*.egg-info/
+.eggs/
+*.egg
+
+# Archivos de distribución
+dist/
+build/
+
+# Otros
+*.sqlite3
